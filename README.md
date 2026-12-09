@@ -23,3 +23,4 @@ is required by a ruleset on `main`:
   `REKEY_BACKEND_TOKEN` (the integration token).
 - The workflow: [`.github/workflows/rekey-merge-approval.yml`](.github/workflows/rekey-merge-approval.yml),
   the script: [`.github/rekey/approve.sh`](.github/rekey/approve.sh).
+ 
